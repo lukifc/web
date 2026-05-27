@@ -1,0 +1,224 @@
+html,body
+{
+background: url("fotos/fondo web.webp") no-repeat;
+background-size:200%;
+color: #FFFAFA;
+font-family: Arial;
+font-size: 12px;
+text-align: center;
+}
+header
+{
+background:no-repeat 95%, no-repeat 5%, purple;
+background-size: 100px 80px, 100px 80px;
+padding: 1em;
+margin: 0 0 1em 0;
+color:black;
+border-radius:1em;  
+font-family: "Indie Flower", cursive;
+font-weight: 400;  
+font-style: normal;
+font-size: 20px;
+}
+article
+{
+background: rgba(50,50,0,0.6);
+border-radius:1em;
+color: #FFFAFA;
+font-family: Broadway;
+font-size: 16px;
+text-align: center;
+}
+
+section
+{
+border-radius:1em;
+font-size: 20px;
+}
+figure
+{
+height: 150px;
+width:150px;
+
+}
+
+#cantantes footer
+
+{
+background: purple;
+border-radius:2em;
+color:white;
+font-size:25px;
+text-align:center;
+}
+
+#KikaLorace
+{
+background: url("fotos/KikaLorace.jpg") no-repeat center;
+background-size: 150px 150px;
+margin: 0 3em 0 0;
+}
+#KikaLorace:hover
+{
+background: url("fotos/KikaLorace.jpg") no-repeat center #A52A2A;
+background-size: 150px 150px;
+margin: 0 3em 0 0;
+}
+#Adele
+{
+background: url("fotos/adele.jpg") no-repeat center;
+background-size: 150px 150px;
+margin: 0 3em 0 0;
+}
+#Adele:hover
+{
+background: url("fotos/adele.jpg") no-repeat center#A52A2A;
+background-size: 150px 150px;
+margin: 0 3em 0 0;
+}
+#Rojuu
+{
+background: url("fotos/Rojuu.jpg") no-repeat center;
+background-size: 150px 150px;
+margin: 0 3em 0 0;
+}
+#Rojuu:hover
+{
+background: url("fotos/Rojuu.jpg") no-repeat center,#A52A2A;
+background-size: 150px 150px;
+margin: 0 3em 0 0;
+}
+#BrunoMars
+{
+background: url("fotos/brunomars.jpg") no-repeat center;
+background-size: 150px 150px;
+}
+#BrunoMars:hover
+{
+background: url("fotos/brunomars.jpg") no-repeat center,#A52A2A;
+background-size: 150px 150px;
+}
+
+
+#KikaLorace,#Adele,#Rojuu,#BrunoMars
+{
+display: inline-block;
+vertical-align:top;
+margin: 0 3,5em 3,5em 3,5em;
+}
+
+#Bandas footer
+
+{
+background: black;
+border-radius:2em;
+color:white;
+font-size:25px;
+text-align:center;
+}
+#Katseye
+{
+background: url("fotos/Katseye.jpg") no-repeat center;
+background-size: 200px 150px;
+margin: 0 5em 0 0;
+}
+#Katseye:hover
+{
+background: url("fotos/Katseye.jpg") no-repeat center,rgb(7, 18, 178);
+background-size: 200px 150px;
+margin: 0 5em 0 0;
+}
+#Ferdinans
+{
+background: url("fotos/Therians.jpg") no-repeat center;
+background-size: 350px 150px;
+margin: 0 5em 0 0;
+}
+#Ferdinans:hover
+{
+background: url("fotos/Therians.jpg") no-repeat center,rgb(7, 18, 178);
+background-size: 350px 150px;
+margin: 0 5em 0 0;
+}
+#Extremoduro
+{
+background: url("fotos/YoMinoria.webp") no-repeat center;
+background-size: 200px 150px;
+}
+#Extremoduro:hover
+{
+background: url("fotos/YoMinoria.webp") no-repeat center,rgb(7, 18, 178);
+background-size: 200px 150px;
+}
+
+#Katseye,#Ferdinans,#Extremoduro
+{
+display: inline-block;
+vertical-align:top;
+margin: 0 3,5em 3,5em 3,5em;
+}
+
+#RECOMENDACIONES,#CALIDAD
+{
+display: inline-block;
+vertical-align:top;
+color: white;
+}
+
+#RECOMENDACIONES:hover
+{
+display: inline-block;
+vertical-align:top;
+background: white;
+color: black;
+}
+
+#CALIDAD:hover
+{
+display: inline-block;
+vertical-align:top;
+background: white;
+color: black;
+}
+
+.artic
+{
+font-family:arial;
+font-size:18px;
+text-align:justify;
+width: 45%;
+color:white;
+padding: 1em;
+}
+
+.artic header
+{
+font-size:28px;
+background: white;
+border-radius:2em;
+color:black;
+padding: 0em;
+text-align:center;
+}
+
+.artic footer
+{
+background: orange;
+border-radius:2em;
+color:white;
+padding: 0em;
+font-size:25px;
+text-align:center;
+}
+
+
+footer
+{
+background:black;
+color:white;
+border-radius:2em;
+padding: 0em;
+margin: 2em 0 1em 0;
+}
+
+
